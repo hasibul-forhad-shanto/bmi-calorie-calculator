@@ -1,0 +1,1 @@
+function calc(){let h=+document.getElementById('h').value/100,w=+document.getElementById('w').value;let bmi=(w/(h*h)).toFixed(1);let cat=bmi<18.5?'Underweight':bmi<25?'Normal ✅':bmi<30?'Overweight':'Obese';document.getElementById('out').textContent=`BMI: ${bmi} - ${cat} | Approx calories: ${Math.round(w*24)} kcal/day`}
